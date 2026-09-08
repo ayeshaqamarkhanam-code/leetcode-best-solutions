@@ -14,10 +14,12 @@ Daily LeetCode problem-solving practice with optimized solutions
 | [0066-plus-one](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0217-contains-duplicate](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0217-contains-duplicate) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0217-contains-duplicate) |
 ## String
 |  |
 | ------- |
@@ -44,6 +46,7 @@ Daily LeetCode problem-solving practice with optimized solutions
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0217-contains-duplicate) |
 ## Divide and Conquer
 |  |
 | ------- |
