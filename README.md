@@ -15,12 +15,14 @@ Daily LeetCode problem-solving practice with optimized solutions
 | [0088-merge-sorted-array](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0119-pascals-triangle-ii](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0119-pascals-triangle-ii) |
+| [0169-majority-element](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0219-contains-duplicate-ii) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0219-contains-duplicate-ii) |
 ## String
@@ -49,11 +51,13 @@ Daily LeetCode problem-solving practice with optimized solutions
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0217-contains-duplicate) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0169-majority-element](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0169-majority-element) |
 ## Tree
 |  |
 | ------- |
@@ -74,4 +78,12 @@ Daily LeetCode problem-solving practice with optimized solutions
 |  |
 | ------- |
 | [0119-pascals-triangle-ii](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0119-pascals-triangle-ii) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/ayeshaqamarkhanam-code/leetcode-best-solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
